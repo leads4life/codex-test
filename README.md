@@ -1,17 +1,22 @@
-# Luma Dental
+# Rosie’s Pizza
 
-A responsive Tailwind-powered dentist website with an appointment-request calendar, a contact form, and a small PHP form-capture backend.
+A production-ready, responsive restaurant website built with semantic HTML5, Tailwind CSS, custom CSS, and vanilla JavaScript.
 
 ## Run locally
 
-Serve the project through PHP so the form endpoint works:
-
 ```bash
-php -S localhost:8000
+python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000/site/](http://localhost:8000/site/). Submissions are written to `api/data/submissions.json` for local development. That directory is ignored by Git; in production, configure a private writable directory outside the web root and replace local JSON storage with an encrypted database or approved patient-intake system.
+Open [http://localhost:8000/site/](http://localhost:8000/site/).
 
-## Deployment
+## Features
 
-The `site/` directory is static and can be published to GitHub Pages as a visual preview, but **GitHub Pages cannot execute PHP**. Deploy the full project to a PHP-capable host (or point the forms to a separately hosted secure API) for functional form handling. Do not collect protected health information through this basic form implementation.
+- Responsive navigation with sticky header and mobile menu
+- Interactive, category-based restaurant menu
+- Scroll-reveal effects with reduced-motion support
+- Keyboard-accessible links, controls, and skip navigation
+- Touch-friendly horizontal food gallery
+- Newsletter interaction and complete restaurant content sections
+
+The page loads Tailwind CSS, Google Fonts, and optimized food photography from their respective CDNs, so an internet connection is required for the fully styled experience.
